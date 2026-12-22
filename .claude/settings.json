@@ -1,10 +1,5 @@
 {
-  "language": "korean",
-  "model": "opusplan",
-  "plansDirectory": ".claude/plans",
-  "showClearContextOnPlanAccept": true,
   "permissions": {
-    "defaultMode": "default",
     "allow": [
       "Bash(git status*)",
       "PowerShell(git status*)",
@@ -14,6 +9,37 @@
       "PowerShell(git log*)",
       "Bash(git show*)",
       "PowerShell(git show*)"
-    ]
-  }
+    ],
+    "defaultMode": "default"
+  },
+  "model": "opusplan",
+  "enabledPlugins": {
+    "savvy-progress@claude-kit": true,
+    "savvy-flow@claude-kit": true,
+    "filetree@claude-code-filetree": true,
+    "replay-theater@app-local": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-kit": {
+      "source": {
+        "source": "github",
+        "repo": "JohnnyVizz/claude-kit"
+      }
+    },
+    "claude-code-filetree": {
+      "source": {
+        "source": "github",
+        "repo": "data-goblin/claude-code-filetree"
+      }
+    },
+    "app-local": {
+      "source": {
+        "source": "directory",
+        "path": "./.claude/local-marketplace"
+      }
+    }
+  },
+  "language": "korean",
+  "showClearContextOnPlanAccept": true,
+  "plansDirectory": ".claude/plans"
 }

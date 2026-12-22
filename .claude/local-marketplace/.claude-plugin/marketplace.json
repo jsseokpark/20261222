@@ -1,0 +1,17 @@
+{
+  "name": "app-local",
+  "owner": { "name": "project" },
+  "metadata": { "description": "이 프로젝트에서만 쓰는 플러그인 목록" },
+  "plugins": [
+    {
+      "name": "replay-theater",
+      "description": "Step through the file edits Claude made in the last turn, one diff at a time.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-code-playground.git",
+        "path": "claude-code/mods/replay-theater",
+        "sha": "569c5283d9a0a7ee7938df85bb32e4f48cbb8c86"
+      }
+    }
+  ]
+}
